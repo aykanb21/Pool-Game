@@ -9,6 +9,7 @@ To do list: Completed tasks are marked with '(X)'
 -Add a cue drawing animation. 
 -Make sprites for balls to animate them rolling.
 -Add a log and a command window. User should be able to reach it using a specific key.
+-Add a working cue ball contact point setter.
 
 Optional:
 -Add a lighting system. Also add shadows to the balls. (X)
