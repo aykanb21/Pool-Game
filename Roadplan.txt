@@ -1,17 +1,17 @@
-To do list:
--Change the table texture to a more accurate version. Change the trapezoid bodies accordingly.
--Fix the problem of cueball going through play balls when its launched too fast.
+To do list: Completed tasks are marked with '(X)'
+-Change the table texture to a more accurate version. Change the trapezoid bodies accordingly. (X)
+-Fix the problem of cueball going through play balls when its launched too fast. (X)
 -Add a pocket detection system to the Update() function to detect when balls get into the pockets. Destroy the ball
- once it gets into the pocket.
--Reset the CueBall position once it gets into a pocket.
--Finish the game when EightBall gets into a pocket.
--Make the initial play ball formation accurate.
--Add a cue drawing animation.
--Make sprites for balls to animate them rolling. Also redesign the ball textures to make them more appealing.
+ once it gets into the pocket. (X)
+-Reset the CueBall position once it gets into a pocket. (X)
+-Finish the game when EightBall gets into a pocket. (X)
+-Make the initial play ball formation accurate. (X)
+-Add a cue drawing animation. 
+-Make sprites for balls to animate them rolling.
 -Add a log and a command window. User should be able to reach it using a specific key.
 
 Optional:
--Add a lighting system. Also add shadows to the balls.
+-Add a lighting system. Also add shadows to the balls. (X)
 -Add a line as a cue guide.
 -Add music.
 -Add a game menu.
